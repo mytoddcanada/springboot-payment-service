@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: springboot-payment-service
+
+  datasource:
+    url: JDBC:mysql://localhost:3306/practice
+    username: root
+    password: admin
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8081
